@@ -17,22 +17,21 @@ function diffInDays(a: Date, b: Date) {
 
 // Course data
 const courses = [
-  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2025-06-18", end: "2025-06-22", type: "Live Stream" },
-  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2025-07-09", end: "2025-07-13", type: "Live Stream" },
-  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2025-08-12", end: "2025-08-16", type: "Live Stream" },
-  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2025-09-09", end: "2025-09-13", type: "Live Stream" },
-  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2025-10-21", end: "2025-10-25", type: "Live Stream" },
-  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2025-11-11", end: "2025-11-15", type: "Live Stream" },
-  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2025-12-09", end: "2025-12-13", type: "Live Stream" },
-  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2026-01-12", end: "2026-01-15", type: "Live Stream" },
-  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2026-02-02", end: "2026-02-05", type: "Live Stream" },
-  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2026-03-09", end: "2026-03-12", type: "Live Stream" },
-  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2026-04-13", end: "2026-04-16", type: "Live Stream" },
-  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2026-05-04", end: "2026-05-07", type: "Live Stream" },
-  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2026-06-08", end: "2026-06-11", type: "Live Stream" },
-  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2026-07-13", end: "2026-07-16", type: "Live Stream" },
-  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2026-08-10", end: "2026-08-13", type: "Live Stream" },
-  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2026-09-14", end: "2026-09-17", type: "Live Stream" },
+
+  // Hyperbaric Medicine Team Training (Live Streaming)
+  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2027-01-18", end: "2027-01-21", type: "Live Stream" },
+  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2027-02-08", end: "2027-02-11", type: "Live Stream" },
+  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2027-03-08", end: "2027-03-11", type: "Live Stream" },
+  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2027-04-12", end: "2027-04-15", type: "Live Stream" },
+  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2027-05-17", end: "2027-05-20", type: "Live Stream" },
+  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2027-06-14", end: "2027-06-17", type: "Live Stream" },
+  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2027-07-19", end: "2027-07-22", type: "Live Stream" },
+  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2027-08-16", end: "2027-08-19", type: "Live Stream" },
+  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2027-09-13", end: "2027-09-16", type: "Live Stream" },
+  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2027-10-18", end: "2027-10-21", type: "Live Stream" },
+  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2027-11-15", end: "2027-11-18", type: "Live Stream" },
+  { title: "#100 - Introduction to Hyperbaric Medicine", start: "2027-12-13", end: "2027-12-16", type: "Live Stream" },
+
   { title: "#100 - Introduction to Hyperbaric Medicine", start: "2026-10-05", end: "2026-10-08", type: "Live Stream" },
   { title: "#100 - Introduction to Hyperbaric Medicine", start: "2026-11-09", end: "2026-11-12", type: "Live Stream" },
   { title: "#100 - Introduction to Hyperbaric Medicine", start: "2026-12-07", end: "2026-12-10", type: "Live Stream" },
@@ -43,14 +42,14 @@ const courses = [
 
 // Map course titles to URLs
 const courseLinks: Record<string, string> = {
-  "#100 - Introduction to Hyperbaric Medicine": "/introhyperbaricmedicine",
-  "#110 - Hyperbaric Core Compentencies": "/hyperbariccorecompetency",
-  "#120 - Multiplace Chamber Operator": "/multiplaceoperations",
-  "#130 - Monoplace Chamber Operator": "/hyperbaricmedicine",
-  "#140 - Tunnelling Chamber Operations Course": "/tunneloperations",
-  "#160 - SOS Hyperlite Chamber Operations": "/soshyperlitechamberoperations",
-  "#180 - Hyperbaric Safety": "/safetyspecialist",
-  "#190 - Inspection and Maintenance of Acrylics": "/acrylicsinspectionandmaintenance",
+  "#100 - Introduction to Hyperbaric Medicine": "/diving/courses/introhyperbaricmedicine",
+  "#110 - Hyperbaric Core Compentencies": "/diving/courses/hyperbariccorecompetency",
+  "#120 - Multiplace Chamber Operator": "/diving/courses/multiplaceoperations",
+  "#130 - Monoplace Chamber Operator": "/diving/courses/hyperbaricmedicine",
+  "#140 - Tunnelling Chamber Operations Course": "/diving/courses/tunneloperations",
+  "#160 - SOS Hyperlite Chamber Operations": "/diving/courses/soshyperlitechamberoperations",
+  "#180 - Hyperbaric Safety": "/diving/courses/safetyspecialist",
+  "#190 - Inspection and Maintenance of Acrylics": "/diving/courses/acrylicsinspectionandmaintenance",
 };
 
 function getMonthName(monthIndex: number) {
@@ -186,7 +185,7 @@ export default function CourseCalendar() {
               ) : (
                 <div
                   key={course.title + i}
-                  className="absolute bg-blue-200 text-blue-900 text-xs font-semibold px-2 py-1 rounded shadow border border-blue-300 truncate"
+                  className="absolute bg-green-200 text-green-900 text-xs font-semibold px-2 py-1 rounded shadow border border-green-300 truncate"
                   style={commonStyle}
                   title={`${course.title} (${course.type})`}
                 >
